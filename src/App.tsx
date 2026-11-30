@@ -1,11 +1,9 @@
-import "./App.css";
+import Hero from "../components/Hero";
 
 function App() {
   return (
-    <main>
-      <h1 className="text-5xl text-orange-500 font-bold">
-        Welcome to the Code Hackademy Arts
-      </h1>
+    <main className="relative w-screen min-h-screen overflow-hidden">
+      <Hero />
     </main>
   );
 }
