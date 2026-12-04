@@ -25,7 +25,7 @@ export default function About() {
     });
   });
   return (
-    <div id="about-section" className="min-h-screen w-screen">
+    <div id="about" className="min-h-screen w-screen">
       <div className="relative mb-8 mt-12 flex flex-col items-center gap-5">
         <div className="font-general text-sm uppercase md:text-[10px]">
           Welcome to zentry

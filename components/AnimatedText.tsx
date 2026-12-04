@@ -39,7 +39,7 @@ export default function AnimatedText({
           z: 0,
           rotationY: 0,
           rotationX: 0,
-          duration: 10,
+          duration: 1,
           stagger: 0.02,
           ease: "power1.inOut",
           scrollTrigger: {
